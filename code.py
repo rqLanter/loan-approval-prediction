@@ -1,8 +1,6 @@
 # 1. Установка зависимостей
 !pip install pyngrok flask pandas numpy scikit-learn joblib
-
-
-
+#code
 import pandas as pd
 import numpy as np
 from sklearn.model_selection import train_test_split
